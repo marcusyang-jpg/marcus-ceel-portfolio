@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marcus Tamondong Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header>
+    <h1>Marcus Tamondong</h1>
+    <nav>
+      <div class="nav-buttons">
+        <button onclick="scrollToSection('home')">Home</button>
+        <button onclick="scrollToSection('about')">About</button>
+        <button onclick="scrollToSection('projects')">Projects</button>
+        <button onclick="scrollToSection('skills')">Skills</button>
+        <button onclick="scrollToSection('resume')">Resume</button>
+        <button onclick="scrollToSection('contact')">Contacts</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HOME SECTION -->
+  <section id="home" class="home-section">
+    <div class="home-content">
+      <div class="home-text">
+  <p class="home-role">GRAPHIC DESIGNER/PHOTOGRAPHER</p>
+  <h2>Hello, my name is Marcus Tamondong</h2>
+  <p class="home-intro">
+    A quiet worker focused on growing, improving, and showing up better every day. Crafting my own path.
+  </p>
+  <div class="home-buttons">
+    <button onclick="scrollToSection('projects')">Projects</button>
+    <button onclick="scrollToSection('reviews')">Reviews</button>
+  </div>
+</div>
+
+      <div class="home-image">
+        <img src="img/img 1.jpg" alt="Marcus Tamondong" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+<section id="about" class="about-section">
+  <h2 class="section-title">About Me</h2>
+  <div class="about-layout">
+    <!-- LEFT: Text and Buttons -->
+    <div class="about-left">
+      <p>
+        I’m someone who’s always driven by curiosity and improvement. I enjoy learning new things, 
+        especially when it comes to technology and hands-on skills, and I’m inspired by people who build, 
+        create, and solve real problems. I like working on things that feel practical and meaningful, and 
+        I’m always pushing myself to level up.
+      </p>
+      <p>I graduated from City College of Calamba and passed the NC III.</p>
+      <p>
+        I focus on creating work that’s clear, efficient, and user-friendly. I’m always open to new tools, 
+        new ideas, and better ways to solve problems.
+      </p>
+
+      <div class="about-buttons">
+        <button onclick="scrollToSection('resume')">View Resume</button>
+        <button onclick="openVideoModal()">View Video</button>
+      </div>
+    </div>
+
+    <!-- RIGHT: Circular Photo -->
+    <div class="about-right">
+      <div class="about-photo-frame">
+        <img src="img/img 2.jpg" alt="Your Photo">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO MODAL -->
+<div id="videoModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeVideoModal()">&times;</span>
+    <video width="100%" controls>
+      <source src="videos/video.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+</div>
+
+
+  <!-- PROJECTS SECTION -->
+<section id="projects">
+  <h2 class="section-title">Projects</h2>
+  <h3 class="sub-title">Featured Works</h3>
+
+  <div class="projects-grid">
+    <!-- Project 1 -->
+    <div class="project-card">
+      <img src="img/img 6.webp" alt="Project 1">
+      <h3 class="project-title">Pumpkin Drawing</h3>
+      <p>A playful digital illustration featuring a large pumpkin on the ground with a smaller one floating above the clouds, styled with soft textures and warm colors.</p>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project-card">
+      <img src="img/img 4.jpg" alt="Project 2">
+      <h3 class="project-title">Banner Ad</h3>
+      <p>It’s a cozy-themed promo ad inviting customers to try a Pumpkin Spice Latte, highlighting café vibes and store hours.</p>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="project-card">
+      <img src="img/img 5.jpg" alt="Project 3">
+      <h3 class="project-title">Social Media Post</h3>
+      <p>Crafted this design to capture the cozy essence of autumn, blending pumpkins, spices, and warm colors around BrewHaven’s Pumpkin Spice Latte to invite customers into a welcoming café atmosphere.</p>
+    </div>
+  </div>
+</section>
+
+
+  <section id="reviews">
+  <h2 class="section-title">Reviews</h2>
+  <div class="review-grid">
+    <!-- Review 1 -->
+    <div class="review-card">
+      <img src="img/leo 1.jpg" alt="Christian Leo Cereno" class="reviewer-photo">
+      <p class="reviewer-quote">“A consistent and passionate on his work”</p>
+      <h3 class="reviewer-name">Christian Leo Cereno</h3>
+      <p class="reviewer-role">Graphic Designer</p>
+    </div>
+
+    <!-- Review 2 -->
+    <div class="review-card">
+      <img src="img/choi 3.jpg" alt="Inigo Edrian Guido" class="reviewer-photo">
+      <p class="reviewer-quote">“Your dedication is impressive and inspiring.”</p>
+      <h3 class="reviewer-name">Inigo Edrian Guido</h3>
+      <p class="reviewer-role">Entrepreneur</p>
+    </div>
+
+    <!-- Review 3 -->
+    <div class="review-card">
+      <img src="img/son 2.jpg" alt="Jericson Tuazon" class="reviewer-photo">
+      <p class="reviewer-quote">“Your work shows great creativity and attention to detail.”</p>
+      <h3 class="reviewer-name">Jericson Tuazon</h3>
+      <p class="reviewer-role">Software Developer</p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- SKILLS SECTION -->
+ <section id="skills">
+  <h2 class="section-title">Skills</h2>
+  <div class="tech-skills">
+    <div class="skill-card">
+      <img src="img/html 1.png" alt="HTML Icon" class="skill-icon" />
+      <h3>HTML</h3>
+      <p>Experienced in creating structured and accessible web pages.</p>
+    </div>
+    <div class="skill-card">
+      <img src="img/css 1.png" alt="CSS Icon" class="skill-icon" />
+      <h3>CSS</h3>
+      <p>Skilled in modern styling, layouts, and responsive design.</p>
+    </div>
+    <div class="skill-card">
+      <img src="img/js 1.png" alt="JavaScript Icon" class="skill-icon" />
+      <h3>JS</h3>
+      <p>Capable of adding interactivity and dynamic features to websites.</p>
+    </div>
+  </div>
+</section>
+
+
+    <!-- SOFT SKILLS -->
+    <section id="soft-skills">
+  <h3 class="sub-title">Soft Skills</h3>
+  <div class="soft-skills-grid">
+    <div class="soft-skill">
+      <label>Communication</label>
+      <div class="skill-bar"><div class="skill-fill" style="width: 90%"></div></div>
+    </div>
+    <div class="soft-skill">
+      <label>Time Management</label>
+      <div class="skill-bar"><div class="skill-fill" style="width: 65%"></div></div>
+    </div>
+    <div class="soft-skill">
+      <label>Adaptability</label>
+      <div class="skill-bar"><div class="skill-fill" style="width: 55%"></div></div>
+    </div>
+    <div class="soft-skill">
+      <label>Creativity</label>
+      <div class="skill-bar"><div class="skill-fill" style="width: 70%"></div></div>
+    </div>
+    <div class="soft-skill">
+      <label>Problem-Solving</label>
+      <div class="skill-bar"><div class="skill-fill" style="width: 95%"></div></div>
+    </div>
+  </div>
+</section>
+
+  </section>
+
+  <!-- RESUME SECTION -->
+  <section id="resume">
+    <h2 class="section-title resume-title">Resume</h2>
+    <div class="resume-frame">
+      <img src="img/resume 1.jpg" alt="Marcus Tamondong Resume">
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <h2 class="contact-title">Contact Me</h2>
+    <p class="contact-text">
+      If you have any further inquiries, feel free to reach out to me <br>
+      through my social media platforms:
+    </p>
+    <div class="social-icons">
+      <a href="https://www.facebook.com/marcus.tamondong/" target="_blank">
+        <img src="img/fb_1-removebg-preview.png" alt="Facebook">
+      </a>
+      <a href="https://www.tiktok.com/@iluvyang0122?_r=1&_t=ZS-91cEU1fN0K0" target="_blank">
+        <img src="img/tiktok_1-removebg-preview.png" alt="TikTok">
+      </a>
+      <a href="https://www.instagram.com/yangcuz?igsh=bXNxNm1uZmh1em41" target="_blank">
+        <img src="img/ig_1-removebg-preview.png" alt="Instagram">
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>@Marcus Tamondong 2025</p>
+  </footer>
+
+<!-- SCRIPTS -->
+  <script src="script.js"></script>
+</body>
+</html>
